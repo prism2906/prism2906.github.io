@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电影七味_七味网_电影七味观影生鲜片库</title>
+<meta name="description" content="电影七味与七味网官方页面，汇集国产佳片、院线新片与经典重映，提供观影专题、影评解读、片单推荐与幕后故事，带你品出电影里的七种滋味。">
+<meta name="keywords" content="电影七味,七味网,观影,片单,影评,电影推荐,国产电影,院线新片">
+<meta property="og:title" content="电影七味_七味网_电影七味观影生鲜片库">
+<meta property="og:description" content="电影七味，七味网的观影内容中心：专题片单、影评解读、幕后故事与影迷交流，一站品全电影滋味。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a2e5e;
+  --brand-2:#b04a7a;
+  --brand-3:#e7b9cd;
+  --accent:#2f7d7b;
+  --ink:#1f2233;
+  --ink-2:#4a4f66;
+  --line:#e2dbe6;
+  --bg:#faf7fb;
+  --bg-2:#f2ecf6;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,34,51,.08);
+  --shadow-lg:0 16px 44px rgba(31,34,51,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:clamp(15px,.95rem + .18vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+h1,h2,h3,h4{line-height:1.32;color:var(--ink);margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,1.1rem + 1.3vw,2.1rem);letter-spacing:.01em}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.muted{color:var(--ink-2)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  padding:.68em 1.35em;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+  background:var(--brand);color:#fff;text-decoration:none;
+}
+.btn:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(122,46,94,.26)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand-3)}
+.btn.ghost:hover{background:#fff;color:var(--brand-2);border-color:var(--brand-2);box-shadow:var(--shadow)}
+.btn.sm{padding:.45em 1em;font-size:.84rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,251,.86);
+  backdrop-filter:blur(12px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:1.35em;height:1.35em;border-radius:50%;
+  background:conic-gradient(from 200deg,#7a2e5e,#b04a7a,#e7b9cd,#2f7d7b,#7a2e5e);
+  flex:0 0 auto;
+}
+.logo small{display:block;font-size:.6rem;font-weight:600;color:var(--ink-2);letter-spacing:.14em}
+.nav{
+  margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;
+}
+.nav a{
+  padding:.45em .82em;border-radius:10px;font-size:.93rem;font-weight:600;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:12px;
+  width:46px;height:42px;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;
+}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:20px}
+.nav-toggle span:nth-child(3){top:26px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 82% 8%,rgba(176,74,122,.22),transparent 62%),
+    radial-gradient(800px 420px at 6% 96%,rgba(47,125,123,.16),transparent 60%),
+    linear-gradient(160deg,#fdfbff 0%,#f4eef8 58%,#efe7f3 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5em;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:#fff;border:1px solid var(--brand-3);
+  padding:.34em 1em;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 3.1vw,3.15rem);letter-spacing:.01em;margin-bottom:.5em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 66%,var(--brand-3) 66%)}
+.hero .lead{font-size:clamp(1rem,.94rem + .35vw,1.12rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  max-width:78%;
+}
+.hero-badge b{color:var(--brand);font-size:.92rem;display:block}
+.hero-badge span{font-size:.75rem;color:var(--ink-2)}
+.hero-badge .tick{
+  width:38px;height:38px;flex:0 0 auto;border-radius:50%;background:var(--bg-2);
+  display:grid;place-items:center;color:var(--brand);font-weight:800;font-size:.85rem;
+}
+
+/* ---------- ticker ---------- */
+.ticker{border-bottom:1px solid var(--line);background:#fff}
+.ticker-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;overflow:hidden}
+.ticker-label{
+  flex:0 0 auto;font-size:.75rem;font-weight:800;letter-spacing:.1em;color:#fff;
+  background:var(--accent);padding:.28em .9em;border-radius:999px;
+}
+.ticker-track{display:flex;gap:2.2rem;font-size:.86rem;color:var(--ink-2);white-space:nowrap;animation:slide 26s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:linear-gradient(180deg,#fff 0%,var(--bg-2) 100%);border-block:1px solid var(--line)}
+
+/* ---------- filter & search ---------- */
+.toolbar{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.toolbar .search-wrap{position:relative}
+.toolbar input[type="search"]{
+  width:100%;padding:.72em 1em .72em 2.6em;border:1px solid var(--line);border-radius:12px;
+  font-size:.96rem;font-family:inherit;color:var(--ink);background:var(--bg);transition:border-color .18s,box-shadow .18s;
+}
+.toolbar input[type="search"]:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(176,74,122,.14);background:#fff}
+.toolbar .search-wrap::before{
+  content:"⌕";position:absolute;left:.95em;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.05rem;line-height:1;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42em 1.05em;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);background:var(--bg-2)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-info{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+.result-info b{color:var(--brand)}
+
+/* ---------- cards ---------- */
+.cards{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card-thumb{position:relative;overflow:hidden;background:var(--bg-2)}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.07)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,34,51,.72);color:#fff;
+  font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:.24em .7em;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em;font-size:1.06rem}
+.card-meta{font-size:.78rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6em}
+.card-meta .dot-sep{opacity:.5}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35em;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.32em .8em;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:rgba(176,74,122,.12);border-color:var(--brand-2);color:var(--brand)}
+.fav-btn{margin-left:auto}
+.fav-btn[aria-pressed="true"]{background:rgba(47,125,123,.12);border-color:var(--accent);color:var(--accent)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+
+/* ---------- columns / text blocks ---------- */
+.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.prose h3{margin-top:1.2em}
+.prose h3:first-child{margin-top:0}
+.prose ul{padding-left:1.15rem;margin:0 0 1em}
+.prose li{margin-bottom:.45em;color:var(--ink-2)}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{position:relative;padding-left:1.6rem;margin-bottom:1.1rem;color:var(--ink-2)}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(176,74,122,.16);
+}
+.timeline b{color:var(--ink);display:block}
+
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow);margin-bottom:1.2rem;
+}
+.aside-card h3{font-size:1rem;margin-bottom:.7em}
+.aside-card ol,.aside-card ul{padding-left:1.1rem;margin:0;color:var(--ink-2);font-size:.9rem}
+.aside-card li{margin-bottom:.5em}
+.mini-list{list-style:none;padding:0;margin:0}
+.mini-list li{display:flex;gap:.7rem;padding:.65rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.mini-list li:last-child{border-bottom:none}
+.mini-list img{width:64px;height:48px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.mini-list b{color:var(--ink);display:block;font-size:.92rem}
+
+/* ---------- spotlights ---------- */
+.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.spot{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.spot:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.spot img{aspect-ratio:5/3;object-fit:cover;width:100%}
+.spot-in{padding:1.05rem 1.15rem 1.2rem}
+.spot-in h3{font-size:1.04rem}
+.spot-in p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8em}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.74rem;font-weight:700;color:var(--brand);background:var(--bg-2);padding:.22em .7em;border-radius:999px}
+
+/* ---------- faq ---------- */
+.faq{max-width:900px;margin-inline:auto}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;
+  padding:0 1.15rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;font-size:.98rem;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;transition:transform .2s;flex:0 0 auto;
+}
+details[open] summary::after{content:"–"}
+details p{font-size:.92rem;color:var(--ink-2);padding-bottom:.95rem;margin:0}
+
+/* ---------- CTA / newsletter ---------- */
+.cta{
+  background:linear-gradient(135deg,#7a2e5e 0%,#8f3a6b 46%,#2f7d7b 130%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:0;max-width:52ch}
+.cta .btn{background:#fff;color:var(--brand)}
+.cta .btn:hover{background:var(--brand-3);color:#43152f}
+
+/* ---------- footer ---------- */
+.site-footer{background:#221a2b;color:#cfc6d6;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9em;letter-spacing:.04em}
+.site-footer a{color:#cfc6d6;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5em}
+.site-footer .logo{color:#fff}
+.site-footer .logo small{color:#b8a9c4}
+.footer-about{font-size:.88rem;line-height:1.85;margin-top:.9em;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#a396ae;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;box-shadow:var(--shadow-lg);
+  display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#221a2b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .hero-badge{left:auto;right:.6rem;bottom:-16px}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1.2rem 1rem;gap:.15rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7em .9em;border-radius:10px}
+  .header-inner{position:relative}
+  .toolbar{grid-template-columns:1fr}
+  .toolbar .count{justify-self:start}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.28rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .hero h1{font-size:1.75rem}
+  .cta{padding:1.5rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"电影七味",
+  "alternateName":"七味网",
+  "url":"https://www.qiwewang.example/",
+  "description":"电影七味是七味网的观影内容中心，提供专题片单、影评解读、幕后故事与影迷交流。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"七味网",
+    "logo":{"@type":"ImageObject","url":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=200&q=70"}
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qiwewang.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="电影七味 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>电影七味<small>七味网 · 观影内容中心</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#pick" class="active">滋味片单</a>
+      <a href="#spotlight">本期焦点</a>
+      <a href="#about">七味理念</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">加入社群</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">七味网 · 2026 冬季放映季</span>
+      <h1>电影七味：在一部片子里尝出<em>七种滋味</em></h1>
+      <p class="lead">电影七味是七味网为影迷准备的内容栏目。我们把一部好电影拆成酸、甜、苦、辣、鲜、涩、醇七种味道，用片单、影评与幕后故事，带你看清每一帧画面的层次，也看清自己的观影口味。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#pick">浏览本期滋味片单</a>
+        <a class="btn ghost" href="#about">七味理念怎么来的</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>7</b><span>滋味分类维度</span></div>
+        <div><b>128</b><span>在库精选影片</span></div>
+        <div><b>46</b><span>原创片单专题</span></div>
+        <div><b>12 月</b><span>冬季放映季更新</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=72" alt="电影七味放映厅里排布的座椅与暖色灯光，呼应七味网的观影主题" width="1100" height="825" loading="eager">
+      <div class="hero-badge">
+        <span class="tick" aria-hidden="true">7</span>
+        <span><b>本期主推：酸味片单</b><span>关于成长与离别的七部小体量佳作</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="wrap ticker-inner">
+    <span class="ticker-label">七味速递</span>
+    <div class="ticker-track">
+      <span>冬季放映季片单已开放筛选</span>
+      <span>“苦味”专题上新六部文艺长片</span>
+      <span>影迷投稿通道持续开放中</span>
+      <span>七味网十二月观影日历发布</span>
+      <span>冬季放映季片单已开放筛选</span>
+      <span>“苦味”专题上新六部文艺长片</span>
+      <span>影迷投稿通道持续开放中</span>
+      <span>七味网十二月观影日历发布</span>
+    </div>
+  </div>
+</div>
+
+<section id="pick">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Taste Picks</span>
+      <h2>电影七味 · 本期滋味片单</h2>
+      <p>按七种滋味分类的精选影片，支持关键词搜索与标签筛选。点击爱心可以表达你的偏好，点击“收”可以把片子加入自己的待看清单，计数与状态会即时反馈。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <label for="searchInput" class="muted" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索影片</label>
+        <input type="search" id="searchInput" placeholder="搜索片名、导演、主题，例如：酸、成长、纪录片" autocomplete="off">
+      </div>
+      <span class="count muted" id="resultCount">共 12 部影片</span>
+    </div>
+
+    <div class="chips" id="chipBar" role="group" aria-label="按滋味标签筛选">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="酸" aria-pressed="false">酸</button>
+      <button class="chip" data-filter="甜" aria-pressed="false">甜</button>
+      <button class="chip" data-filter="苦" aria-pressed="false">苦</button>
+      <button class="chip" data-filter="辣" aria-pressed="false">辣</button>
+      <button class="chip" data-filter="鲜" aria-pressed="false">鲜</button>
+      <button class="chip" data-filter="涩" aria-pressed="false">涩</button>
+      <button class="chip" data-filter="醇" aria-pressed="false">醇</button>
+    </div>
+
+    <p class="result-info" id="resultHint">当前展示 <b>全部</b> 滋味分类下的影片，共 <b>12</b> 部。</p>
+
+    <div class="cards" id="cardGrid">
+
+      <article class="card" data-tags="酸 成长 剧情" data-title="酸柠之夏 青春 成长">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="酸柠之夏 影片中少年骑车穿过夏日林荫道的画面" width="700" height="438" loading="lazy">
+          <span class="card-tag">酸味</span>
+        </div>
+        <div class="card-body">
+          <h3>酸柠之夏</h3>
+          <div class="card-meta"><span>成长剧情</span><span class="dot-sep">·</span><span>2026 冬季展映</span></div>
+          <p>一部关于告别与自洽的小体量作品。少年在最后一个暑假里学会承认自己不再是孩子，酸涩不是坏事，它是长开之前的必经味道。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="28">♥ <span>28</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="甜 家庭 温情" data-title="甜盐时光 家庭 治愈">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="甜盐时光 影片里老式厨房中家人一同备餐的温暖场景" width="700" height="438" loading="lazy">
+          <span class="card-tag">甜味</span>
+        </div>
+        <div class="card-body">
+          <h3>甜盐时光</h3>
+          <div class="card-meta"><span>家庭治愈</span><span class="dot-sep">·</span><span>冬日暖场首选</span></div>
+          <p>三代人在一间老厨房里重新学会说话。甜味来得不猛烈，像糖慢慢化开，适合在冷天里配一杯热饮看完整个片尾字幕。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="41">♥ <span>41</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="苦 现实 长片" data-title="苦茶街 现实 文艺">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="苦茶街 影片中老街茶馆门口的黄昏光影" width="700" height="438" loading="lazy">
+          <span class="card-tag">苦味</span>
+        </div>
+        <div class="card-body">
+          <h3>苦茶街</h3>
+          <div class="card-meta"><span>现实文艺</span><span class="dot-sep">·</span><span>长镜头叙事</span></div>
+          <p>六户人家、一条老街、四个月的拍摄周期。影片不急着给答案，它把生活的苦按原样端给你，回甘在最后二十分钟才出现。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="33">♥ <span>33</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="辣 悬疑 类型" data-title="辣椒巷 悬疑 犯罪">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="辣椒巷 影片中霓虹灯映照下的傍晚巷道" width="700" height="438" loading="lazy">
+          <span class="card-tag">辣味</span>
+        </div>
+        <div class="card-body">
+          <h3>辣椒巷</h3>
+          <div class="card-meta"><span>悬疑犯罪</span><span class="dot-sep">·</span><span>高密度类型片</span></div>
+          <p>节奏像一勺滚油，从头呛到结尾。线索埋在日常物件里，第二次重看会发现自己第一次忽略了太多细节，适合喜欢反复品的观众。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="52">♥ <span>52</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="鲜 纪录片 自然" data-title="鲜野纪 纪录片 自然">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="鲜野纪 纪录片拍摄的清晨森林与透光树影" width="700" height="438" loading="lazy">
+          <span class="card-tag">鲜味</span>
+        </div>
+        <div class="card-body">
+          <h3>鲜野纪</h3>
+          <div class="card-meta"><span>自然纪录</span><span class="dot-sep">·</span><span>四季实拍</span></div>
+          <p>摄制组跟拍四个季节，把山野里最新鲜的那口气存进镜头。看完会想去外面走一走，也是七味片单里最解腻的一部。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="37">♥ <span>37</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="涩 文艺 作者电影" data-title="涩年 文艺 作者电影">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="涩年 影片中空荡影院里的一排红色座椅" width="700" height="438" loading="lazy">
+          <span class="card-tag">涩味</span>
+        </div>
+        <div class="card-body">
+          <h3>涩年</h3>
+          <div class="card-meta"><span>作者电影</span><span class="dot-sep">·</span><span>慢节奏</span></div>
+          <p>涩味不是缺点，是尚未熟透的诚实。影片留白很多，台词很少，人物之间的沉默比对话更长，适合一个人安静地看完。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="19">♥ <span>19</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="醇 历史 年代" data-title="醇年酒馆 年代 群像">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="醇年酒馆 影片里木质吧台与挂满旧照片的墙面" width="700" height="438" loading="lazy">
+          <span class="card-tag">醇味</span>
+        </div>
+        <div class="card-body">
+          <h3>醇年酒馆</h3>
+          <div class="card-meta"><span>年代群像</span><span class="dot-sep">·</span><span>长线叙事</span></div>
+          <p>一座酒馆串起三十年的光景。醇味来自时间的堆叠，人物越往后越有分量，七味网把它放在“值得重看”的第一位。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="46">♥ <span>46</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="酸 甜 青春 爱情" data-title="半糖汽水 青春 爱情">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="半糖汽水 影片中影院放映机与光束的青春场景" width="700" height="438" loading="lazy">
+          <span class="card-tag">酸甜</span>
+        </div>
+        <div class="card-body">
+          <h3>半糖汽水</h3>
+          <div class="card-meta"><span>青春爱情</span><span class="dot-sep">·</span><span>轻喜剧</span></div>
+          <p>酸甜两种味道在同一个故事里来回切换。它对青春期的笨拙格外宽容，笑声落下来之后，留下的是一点轻微的遗憾。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="63">♥ <span>63</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="苦 鲜 城市 纪实" data-title="早市七点 城市 纪实">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1493119508027-2b584f234d6c?auto=format&fit=crop&w=700&q=70" alt="早市七点 影片记录清晨城市街道与摊贩的烟火气" width="700" height="438" loading="lazy">
+          <span class="card-tag">苦鲜</span>
+        </div>
+        <div class="card-body">
+          <h3>早市七点</h3>
+          <div class="card-meta"><span>城市纪实</span><span class="dot-sep">·</span><span>素人出演</span></div>
+          <p>全部角色由摊主与顾客本色出演。苦是生计的分量，鲜是清晨那一口热汤。七味网称它是“最有生活温度的一部”。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="35">♥ <span>35</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="辣 醇 动作 犯罪" data-title="辣火线 动作 犯罪">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=70" alt="辣火线 影片中夜间城市高架桥上的追车场面" width="700" height="438" loading="lazy">
+          <span class="card-tag">辣醇</span>
+        </div>
+        <div class="card-body">
+          <h3>辣火线</h3>
+          <div class="card-meta"><span>动作犯罪</span><span class="dot-sep">·</span><span>实拍特技</span></div>
+          <p>前半段火力全开，后半段沉下来变成一瓶老酒。辣提供速度，醇提供余韵，两种味道交替，是冬季放映季里最“上头”的一部。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="58">♥ <span>58</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="涩 苦 实验 影像" data-title="涩镜 实验 影像">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="涩镜 影片中胶片放映室里的卷片与设备特写" width="700" height="438" loading="lazy">
+          <span class="card-tag">苦涩</span>
+        </div>
+        <div class="card-body">
+          <h3>涩镜</h3>
+          <div class="card-meta"><span>实验影像</span><span class="dot-sep">·</span><span>短片合集</span></div>
+          <p>六段实验短片的合集，讨论影像与记忆之间的关系。观影门槛不低，但坚持看完的人几乎都会在留言区写下“像被轻轻拧了一下”。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="14">♥ <span>14</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="甜 醇 动画 合家欢" data-title="甜酿 动画 合家欢">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70" alt="甜酿 影片中手绘风格的酿酒小屋与暖黄灯火" width="700" height="438" loading="lazy">
+          <span class="card-tag">甜醇</span>
+        </div>
+        <div class="card-body">
+          <h3>甜酿</h3>
+          <div class="card-meta"><span>动画合家欢</span><span class="dot-sep">·</span><span>适合全家</span></div>
+          <p>手绘质感动画，讲一间小屋里酿造的故事。孩子看热闹，大人看时间。七味网建议放在岁末的最后一个晚上看，收尾干净。</p>
+          <div class="card-foot">
+            <button class="like-btn" aria-pressed="false" data-like="44">♥ <span>44</span></button>
+            <button class="fav-btn" aria-pressed="false">＋ 收</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty-state" id="emptyState" hidden>没有找到匹配的影片，换个关键词试试，或点击“全部”清空筛选条件。</div>
+
+    <div style="margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.8rem">
+      <button class="btn ghost sm" id="copyLink">复制本页链接</button>
+      <button class="btn ghost sm" id="shareBtn">分享这份片单</button>
+      <button class="btn ghost sm" id="submitBtn">投稿 / 推荐影片</button>
+    </div>
+  </div>
+</section>
+
+<section id="spotlight" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Spotlight</span>
+      <h2>本期焦点：七味网冬季放映季的三个观察</h2>
+      <p>十二月是影迷一年中密度最高的时段。我们把这一年的观影记忆按味道归档，挑出三个最值得聊的话题，供你在片单之外多一条思路。</p>
+    </div>
+    <div class="spot-grid">
+      <article class="spot">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="七味网冬季放映季专题现场，观众在放映厅内等待开场" width="700" height="420" loading="lazy">
+        <div class="spot-in">
+          <h3>小体量电影的“鲜”为何被重新看见</h3>
+          <p>今年被反复讨论的多是预算不高、故事很小的作品。它们不追求浓烈的调味，靠的是准确的细节与诚恳的观察，这恰好呼应了七味里“鲜”的定义：不加工，也不掩饰。</p>
+          <div class="tag-row"><span class="tag">鲜</span><span class="tag">专题观察</span></div>
+        </div>
+      </article>
+      <article class="spot">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="观众在温暖的放映厅外讨论影片，体现电影七味的观影交流场景" width="700" height="420" loading="lazy">
+        <div class="spot-in">
+          <h3>影评变了，影迷的连接方式也变了</h3>
+          <p>影评从长文走向短句，从结论走向陪伴。七味网的做法是把每部影片的“味道笔记”放在最前面，让读者先认出自己的口味，再决定要不要走进正片。</p>
+          <div class="tag-row"><span class="tag">影评</span><span class="tag">社区</span></div>
+        </div>
+      </article>
+      <article class="spot">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="电影七味片单页面中关于苦味长片的专题视觉与老街夕阳" width="700" height="420" loading="lazy">
+        <div class="spot-in">
+          <h3>“苦味”内容需要被更耐心地对待</h3>
+          <p>现实题材常被贴上“沉重”的标签，但苦从来不是终点。七味网在冬季放映季专门开设苦味专区，鼓励观众把一部片子的余味留到第二天再聊。</p>
+          <div class="tag-row"><span class="tag">苦</span><span class="tag">现实题材</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="prose">
+        <h2>电影七味的理念：把观影变成一次细嚼</h2>
+        <p>很多影迷都有过这样的体验：散场之后说不上好坏，只记得某个镜头、某句台词，或者某一瞬间的沉默。电影七味想做的，就是替这份模糊的感受找到名字。我们把影片的风味拆成七类，不是为了给电影贴标签，而是提供一套可交流的语言。</p>
+        <h3>七种滋味，七种观看角度</h3>
+        <ul>
+          <li><strong>酸</strong>——成长进程里的失衡感，往往是离别的预演。</li>
+          <li><strong>甜</strong>——不讲道理的好感，让人愿意等片尾字幕走完。</li>
+          <li><strong>苦</strong>——现实的分量，需要耐心才能等到它的回甘。</li>
+          <li><strong>辣</strong>——类型的速度与刺激，考验节奏与胆量。</li>
+          <li><strong>鲜</strong>——未经修饰的细节，是生活本身的味道。</li>
+          <li><strong>涩</strong>——留白与克制，还没准备好的表达。</li>
+          <li><strong>醇</strong>——时间堆叠出的厚度，越看越沉。</li>
+        </ul>
+        <h3>七味网如何挑选影片</h3>
+        <p>七味网的选片原则有三条：一是能留下具体画面，二是能引起真实讨论，三是重看时仍有余味。我们不追热点榜单，也不按票房排序，而是把镜头语言、表演细节与观影后的对话空间放在前面。每一部进入片单的影片，都会附上一段气味笔记式的短评，说明它为什么归到这一味，以及它可能不适合哪类观众。</p>
+        <h3>内容与读者一起生长</h3>
+        <p>电影七味的片单并非编辑部单向输出。影迷可以直接投稿推荐影片，写下自己的味道判断；也可以在卡片上点赞、收藏，把片单留作下一次的观影地图。我们会定期把读者提到的片子补进专题，让内容库保持新鲜。这种共同维护的方式，让七味网更像一个长期有人打理的小型资料馆，而不是一次性的资讯集合。</p>
+        <h3>关于观影方式的小建议</h3>
+        <p>七味网建议把片子看成一顿饭：开场前放下手机，正片时不做别的，散场后留十分钟什么都不做，只是坐着。若你愿意，可以写下三个关键词描述这部片子的味道，这正是电影七味最初被创造出来的原因。</p>
+      </div>
+
+      <aside>
+        <div class="aside-card">
+          <h3>冬季放映日历</h3>
+          <ul class="timeline">
+            <li><b>12 月 5 日</b>酸味与涩味双片联映，映后有一场短分享。</li>
+            <li><b>12 月 12 日</b>鲜味纪录片单元，全部为实拍素材。</li>
+            <li><b>12 月 19 日</b>苦味长片专夜，两场之间留出休息时间。</li>
+            <li><b>12 月 26 日</b>甜醇合家场，适合带家人一起看。</li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>七味网本月编辑推荐</h3>
+          <ul class="mini-list">
+            <li>
+              <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=160&q=70" alt="编辑推荐影片酸柠之夏的夏日林荫道画面缩略图" width="160" height="120" loading="lazy">
+              <span><b>酸柠之夏</b>把告别拍得很轻，却让人记很久。</span>
+            </li>
+            <li>
+              <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=160&q=70" alt="编辑推荐影片甜盐时光的厨房场景缩略图" width="160" height="120" loading="lazy">
+              <span><b>甜盐时光</b>冷天里的最佳暖场片。</span>
+            </li>
+            <li>
+              <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=160&q=70" alt="编辑推荐影片苦茶街的老街黄昏缩略图" width="160" height="120" loading="lazy">
+              <span><b>苦茶街</b>回甘在最后二十分钟。</span>
+            </li>
+            <li>
+              <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=160&q=70" alt="编辑推荐影片涩年的影院座椅缩略图" width="160" height="120" loading="lazy">
+              <span><b>涩年</b>适合一个人安静看完。</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Watch Guide</span>
+      <h2>观影指南：不同心情该选哪一味</h2>
+      <p>七味网常收到一类提问：今天有点累，到底该看什么。下面这份对照建议来自编辑部的长期记录，按状态而非按类型来推荐，供你快速定位。</p>
+    </div>
+    <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      <div class="prose" style="padding:1.3rem 1.4rem">
+        <h3>心里发闷时 → 选鲜</h3>
+        <p>鲜味影片通常节奏舒展、画面干净，纪录片与自然题材居多。它们不提供情绪出口，只提供一口新鲜空气。看完之后人容易想出门走走，这是电影七味最常推荐的“解压味”。</p>
+      </div>
+      <div class="prose" style="padding:1.3rem 1.4rem">
+        <h3>想被理解时 → 选甜</h3>
+        <p>甜味作品人物关系清晰，情感落点明确。它们不回避生活的难，只是最后愿意给一个温热的收束。适合下班之后，或者和家里人在同一张沙发上一起看。</p>
+      </div>
+      <div class="prose" style="padding:1.3rem 1.4rem">
+        <h3>需要被推一把时 → 选辣</h3>
+        <p>辣味影片信息密度高、转折密集，适合精力尚可的夜晚。七味网提示：不要一边刷手机一边看，这类片子一旦分神，线索就接不上了，体验会大打折扣。</p>
+      </div>
+      <div class="prose" style="padding:1.3rem 1.4rem">
+        <h3>想认真想一想 → 选苦</h3>
+        <p>苦味长片往往需要完整的两个小时以上。建议提前安排好时间，中间不被打断。散场后别马上打开社交媒体，先让自己安静十分钟，再决定要不要读影评。</p>
+      </div>
+      <div class="prose" style="padding:1.3rem 1.4rem">
+        <h3>想独自待会儿 → 选涩</h3>
+        <p>涩味作品留白多、台词少，对观众的耐心有要求。它们通常不适合群体观看，一个人、一盏灯、一副耳机，是七味网给出的标准配置。</p>
+      </div>
+      <div class="prose" style="padding:1.3rem 1.4rem">
+        <h3>想慢慢回味 → 选醇</h3>
+        <p>醇味影片时间跨度长、人物线多，适合放在周末的下午，留出消化空间。七味网建议看过后隔几周重看一次，第二次往往能尝到第一次错过的层次。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;margin-inline:auto">
+      <span class="kicker">FAQ</span>
+      <h2>关于电影七味的常见问答</h2>
+      <p>整理自七味网读者留言里出现频率最高的问题，点击题目即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>电影七味的“七味”是固定分类吗？</summary>
+        <p>七味是一套用来交流的观看角度，而不是严格的分级制度。一部影片可以同时属于两三味，例如《半糖汽水》属于酸甜，《辣火线》属于辣醇。分类的作用是帮助你更快找到想看的情绪走向。</p>
+      </details>
+      <details>
+        <summary>七味网的片单多久更新一次？</summary>
+        <p>常规片单每月更新一轮，冬季放映季会额外发布主题片单。上一轮片单不会被清空，而是进入资料库，可以在页面顶部的搜索框里按关键词检索。</p>
+      </details>
+      <details>
+        <summary>页面上的点赞和收藏会保存吗？</summary>
+        <p>点赞与收藏保存在你当前使用的浏览器中，刷新后依然保留；清除浏览器数据或更换设备后需要重新标记。这两个按钮只是帮你整理自己的观看清单，不涉及账号。</p>
+      </details>
+      <details>
+        <summary>我想投稿推荐一部影片，该怎么参与？</summary>
+        <p>点击片单区域下方的“投稿 / 推荐影片”按钮，在弹窗里填写片名与推荐理由即可。编辑部会按滋味分类整理，合适的推荐会进入下一轮片单，并在对应卡片上标注来源。</p>
+      </details>
+      <details>
+        <summary>七味网的影评与短评有什么区别？</summary>
+        <p>短评是卡片上的一段气味笔记，解决“这是什么味道”的问题；影评是更完整的解读，讨论镜头、表演与结构，解决“它为什么成立”的问题。两者都可以在七味网查阅。</p>
+      </details>
+      <details>
+        <summary>为什么有些片子被标为“适合单独观看”？</summary>
+        <p>涩味与部分苦味作品的节奏偏慢、留白较多，对观众注意力要求高。这类影片在多人环境中容易被闲聊打断，因此七味网的观影建议里会专门标注，仅供你安排时间时参考。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe" class="alt">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>加入七味网观影社群</h2>
+        <p>每月一封邮件，包含本期滋味片单、放映日历与一篇长文解读。不会频繁打扰，也不会把你的邮箱用在别处。在邮件里，我们还保留一小块读者留言区，用来交换看片后的那点余味。</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+        <a class="btn" href="#pick">回到片单</a>
+        <button class="btn" id="subscribeBtn" type="button" style="background:#fff;color:var(--brand)">订阅月度观影信</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top">
+          <span class="dot" aria-hidden="true"></span>
+          <span>电影七味<small>七味网 · 观影内容中心</small></span>
+        </a>
+        <p class="footer-about">电影七味是七味网的观影内容栏目，用酸、甜、苦、辣、鲜、涩、醇七种滋味整理片单、影评与幕后故事，帮助影迷找到当下想看的那一部。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#pick">本期滋味片单</a></li>
+          <li><a href="#spotlight">本期焦点观察</a></li>
+          <li><a href="#about">七味理念</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>滋味分类</h4>
+        <ul>
+          <li><a href="#pick">酸味 · 成长与告别</a></li>
+          <li><a href="#pick">甜味 · 家庭与治愈</a></li>
+          <li><a href="#pick">苦味 · 现实与长片</a></li>
+          <li><a href="#pick">鲜味 · 纪实与自然</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与参与</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅观影信</a></li>
+          <li><a href="#pick">投稿推荐影片</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 电影七味 · 七味网 版权所有</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || title.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 部影片';
+    emptyState.hidden = visible !== 0;
+    var label = activeFilter === 'all' ? '全部' : activeFilter + '味';
+    resultHint.innerHTML = '当前展示 <b>' + label + '</b> 滋味分类下的影片，共 <b>' + visible + '</b> 部。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 140);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value = ''; applyFilters(); }
+  });
+  applyFilters();
+
+  /* ---------- 点赞 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('span');
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(likeBtn.getAttribute('data-like'), 10);
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        num.textContent = base;
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        num.textContent = base + 1;
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.innerHTML = on ? '＋ 收' : '✓ 已收';
+      showToast(on ? '已从待看清单移除' : '已加入你的待看清单');
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title:'电影七味 · 本期滋味片单', text:'七味网按酸、甜、苦、辣、鲜、涩、醇整理的观影片单', url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('已准备好分享内容，可复制链接发送给朋友');
+      fallbackCopy(window.location.href, function(){});
+    }
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modal = document.createElement('div');
+  modal.setAttribute('role','dialog');
+  modal.setAttribute('aria-modal','true');
+  modal.setAttribute('aria-labelledby','modalTitle');
+  modal.style.cssText = 'position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1.2rem;background:rgba(31,34,51,.55);backdrop-filter:blur(3px)';
+  modal.innerHTML = ''
+    + '<div style="background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem 1.6rem 1.3rem;box-shadow:0 24px 60px rgba(31,34,51,.28)">'
+    + '  <h3 id="modalTitle" style="margin-bottom:.4em">投稿 / 推荐一部影片</h3>'
+    + '  <p class="muted" style="font-size:.9rem">写下片名与一句推荐理由，我们会按七种滋味整理，合适的推荐将进入下一轮片单。</p>'
+    + '  <label for="mTitle" style="display:block;font-size:.85rem;font-weight:700;margin-bottom:.3em">影片名称</label>'
+    + '  <input id="mTitle" type="text" placeholder="例如：苦茶街" style="width:100%;padding:.65em 1em;border:1px solid #e2dbe6;border-radius:10px;font-family:inherit;font-size:.92rem;margin-bottom:.9rem">'
+    + '  <label for="mReason" style="display:block;font-size:.85rem;font-weight:700;margin-bottom:.3em">推荐理由</label>'
+    + '  <textarea id="mReason" rows="3" placeholder="它属于哪一味？为什么值得看？" style="width:100%;padding:.65em 1em;border:1px solid #e2dbe6;border-radius:10px;font-family:inherit;font-size:.92rem;resize:vertical;margin-bottom:1rem"></textarea>'
+    + '  <div style="display:flex;gap:.7rem;justify-content:flex-end">'
+    + '    <button class="btn ghost sm" id="modalClose" type="button">取消</button>'
+    + '    <button class="btn sm" id="modalSend" type="button">提交推荐</button>'
+    + '  </div>'
+    + '</div>';
+  document.body.appendChild(modal);
+  var lastFocused = null;
+  function openModal(){
+    lastFocused = document.activeElement;
+    modal.style.display = 'grid';
+    document.getElementById('mTitle').focus();
+  }
+  function closeModal(){
+    modal.style.display = 'none';
+    if(lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.style.display === 'grid') closeModal();
+  });
+  modal.querySelector('#modalClose').addEventListener('click', closeModal);
+  modal.querySelector('#modalSend').addEventListener('click', function(){
+    var t = modal.querySelector('#mTitle').value.trim();
+    var r = modal.querySelector('#mReason').value.trim();
+    if(!t || !r){
+      showToast('请先填写影片名称与推荐理由');
+      return;
+    }
+    modal.querySelector('#mTitle').value = '';
+    modal.querySelector('#mReason').value = '';
+    closeModal();
+    showToast('推荐已收到，感谢你的投稿');
+  });
+
+  /* ---------- 订阅提示 ---------- */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('已为你登记月度观影信，每月一封，可随时退订');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
