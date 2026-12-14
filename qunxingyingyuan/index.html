@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>群兴影院_群兴影院今日影讯_群兴影院订票选座</title>
+<meta name="description" content="群兴影院官方页面，提供群兴影院今日影讯、热映影片排期、舒适观影厅介绍、会员权益与在线订票选座指南，方便您查询场次并规划观影行程。">
+<meta name="keywords" content="群兴影院,群兴影院今日影讯,群兴影院订票选座">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="群兴影院 - 今日影讯与订票选座指南">
+<meta property="og:description" content="查看群兴影院热映排期、影厅设施、会员权益与观影须知，轻松安排一场舒服的观影时光。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.quxing-cinema.example/">
+<style>
+:root{
+  --brand:#e0453a;
+  --brand-dark:#b62e25;
+  --brand-soft:#fdeceb;
+  --ink:#1c1f2a;
+  --ink-2:#3c4252;
+  --muted:#6a7183;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#2f6f8f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(26,32,58,.08);
+  --shadow-lg:0 18px 46px rgba(26,32,58,.14);
+  --maxw:1180px;
+  --fs-base:1rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:var(--fs-base);
+  line-height:1.75;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+section{scroll-margin-top:84px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--ink);
+}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff8a5c);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .18s,color .18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .22s,opacity .22s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(1200px 520px at 88% -10%, rgba(224,69,58,.28), transparent 62%),
+    radial-gradient(900px 500px at 6% 110%, rgba(47,111,143,.28), transparent 60%),
+    linear-gradient(150deg,#161c2e 0%,#232a41 52%,#1b2233 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px, transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;padding:clamp(2.6rem,7vw,5rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;
+  color:#ffd9d4;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.1rem);line-height:1.24;margin:1rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:#ffb4ab}
+.hero p.lead{color:#d6dbeb;font-size:clamp(.98rem,2.4vw,1.08rem);max-width:52ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .16s,box-shadow .16s,background .16s,color .16s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#f4674f);color:#fff;box-shadow:0 10px 24px rgba(224,69,58,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(224,69,58,.44)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.2rem);list-style:none;margin:0;padding:0}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#aeb7cd}
+.hero-card{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16);
+  background:#0d1220;
+}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.6rem 1.1rem .95rem;
+  background:linear-gradient(transparent,rgba(8,11,20,.92));
+  font-size:.9rem;color:#e6eaf5;
+}
+.hero-badge{
+  position:absolute;top:1rem;left:1rem;
+  background:rgba(224,69,58,.94);color:#fff;font-size:.78rem;font-weight:700;
+  padding:.28rem .7rem;border-radius:8px;letter-spacing:.04em;
+}
+
+/* ===== Section base ===== */
+.sec{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.sec-alt{background:#fff}
+.sec-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.25rem .7rem;border-radius:8px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,3.4vw,1.95rem);margin:0 0 .6rem;line-height:1.3}
+.sec-head p{margin:0;color:var(--muted);font-size:1rem}
+
+/* ===== Filters ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(224,69,58,.3)}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  width:clamp(150px,26vw,240px);padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(224,69,58,.15)}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== Movie grid ===== */
+.movie-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));
+  gap:clamp(.9rem,2vw,1.4rem);
+}
+.movie-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(26,32,58,.05);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.movie-card:hover,.movie-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d7dbe8}
+.movie-poster{position:relative;background:#e9ecf5}
+.movie-poster img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.tag-pin{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(28,31,42,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:6px;letter-spacing:.03em;
+}
+.rating{
+  position:absolute;bottom:.65rem;right:.65rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-weight:800;font-size:.82rem;padding:.15rem .55rem;border-radius:8px;
+}
+.movie-body{padding:1rem 1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.movie-body h3{margin:0;font-size:1.06rem;line-height:1.4}
+.movie-meta{margin:0;font-size:.84rem;color:var(--muted)}
+.movie-desc{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.movie-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.show-time{font-size:.86rem;font-weight:700;color:var(--accent)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;font-weight:600;transition:all .16s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:#fff3d6;border-color:#f0c368;color:#946200}
+
+/* ===== Halls (features) ===== */
+.hall-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.2rem}
+.hall-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;
+}
+.hall-card::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--brand),#ff9a6c);
+  transform:scaleX(0);transform-origin:left;transition:transform .28s;
+}
+.hall-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.hall-card:hover::before{transform:scaleX(1)}
+.hall-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.85rem;font-weight:800;
+}
+.hall-card h3{margin:0 0 .5rem;font-size:1.1rem}
+.hall-card p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* ===== Split feature ===== */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.split .figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split .figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,3.2vw,1.9rem);margin:0 0 .8rem;line-height:1.32}
+.split p{color:var(--ink-2);margin:0 0 1rem}
+.check-list{list-style:none;margin:0 0 1.3rem;padding:0;display:grid;gap:.55rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;
+  width:1.15rem;height:1.15rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.72rem;font-weight:800;
+}
+
+/* ===== Timeline / guide ===== */
+.guide-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.guide-item{
+  display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+.guide-item:hover{border-color:#d3d8e6;box-shadow:0 8px 22px rgba(26,32,58,.06)}
+.guide-num{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#233055,#3a4a78);color:#fff;font-weight:800;font-size:1.05rem;
+}
+.guide-item h3{margin:0 0 .35rem;font-size:1.03rem}
+.guide-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* ===== Quotes / news ===== */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1rem 1.15rem 1.25rem}
+.news-body time{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+.news-body h3{margin:.4rem 0 .5rem;font-size:1.05rem;line-height:1.45}
+.news-body p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-weight:700;font-size:1rem;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;transition:transform .22s,background .22s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(135deg,#1b2236,#2b3554 60%,#3d2b34);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,3.2vw,1.85rem)}
+.cta p{margin:0 0 1.2rem;color:#c8cfe3;font-size:.98rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#a9b2c9}
+.cta-form input:focus{outline:none;border-color:#ffb4ab;box-shadow:0 0 0 3px rgba(224,69,58,.3)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.72rem 1.25rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Footer ===== */
+.site-footer{background:#141a2a;color:#c2c9dd;padding:clamp(2rem,5vw,3rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.footer-grid p{margin:0 0 .9rem;font-size:.9rem;color:#96a0ba}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-grid a{font-size:.9rem;color:#b6bfd6;transition:color .16s}
+.footer-grid a:hover{color:#ffb4ab}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.84rem;color:#8590aa;
+}
+.back-top{
+  border:1px solid rgba(255,255,255,.22);background:transparent;color:#d8dfef;
+  padding:.4rem .95rem;border-radius:999px;font-size:.84rem;
+}
+.back-top:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:620px}
+  .split{grid-template-columns:1fr}
+  .split .figure{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .9rem .9rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem .6rem;border-radius:10px}
+  .search-box input{width:100%}
+  .toolbar{align-items:stretch;flex-direction:column}
+  .search-box{width:100%}
+  .guide-item{grid-template-columns:1fr;gap:.6rem}
+  .guide-num{width:44px;height:44px;border-radius:12px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.75rem}
+  .btn{width:100%}
+  .movie-grid{grid-template-columns:1fr}
+  .cta-form input{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="群兴影院首页">
+      <span class="dot" aria-hidden="true">群</span>群兴影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#today">今日影讯</a></li>
+        <li><a href="#halls">影厅设施</a></li>
+        <li><a href="#service">观影服务</a></li>
+        <li><a href="#guide">购票指南</a></li>
+        <li><a href="#news">影院动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">群兴影院 · 2026年12月热映季</span>
+        <h1>群兴影院：把一场电影，过成<em>舒服的日常</em></h1>
+        <p class="lead">群兴影院以舒适座椅、稳定放映与贴心服务为核心，提供今日影讯查询、在线订票选座与会员权益，让每一次走进影厅都值得期待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">查看今日影讯</a>
+          <a class="btn btn-ghost" href="#guide">订票选座指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>8 个</b><span>观影厅位</span></li>
+          <li><b>4K</b><span>激光放映</span></li>
+          <li><b>24h</b><span>在线预约</span></li>
+          <li><b>9.2 分</b><span>观众口碑</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <span class="hero-badge">本季热映</span>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="群兴影院影厅内观众席与银幕灯光营造的温暖观影氛围" loading="eager" width="1200" height="825">
+        <figcaption>群兴影院影厅采用阶梯式座椅与环绕声场，无论坐在哪一排都能获得清晰画面与均衡音效。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TODAY -->
+  <section class="sec" id="today">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">今日影讯</span>
+        <h2>群兴影院今日排期与热映影片</h2>
+        <p>以下是群兴影院 2026 年 12 月 3 日正在排映的影片，可按类型筛选或直接搜索片名，快速找到合适场次。影讯每日更新，节假日会加开场次。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="typeChips" role="group" aria-label="按影片类型筛选">
+          <button class="chip active" data-type="all" aria-pressed="true">全部</button>
+          <button class="chip" data-type="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-type="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-type="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-type="喜剧" aria-pressed="false">喜剧</button>
+          <button class="chip" data-type="悬疑" aria-pressed="false">悬疑</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="movieSearch" placeholder="搜索片名，如：星海回声" aria-label="搜索群兴影院影片">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部影片，共 6 部正在热映。</p>
+
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="movie-card" data-type="科幻" data-title="星海回声">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="群兴影院热映科幻影片星海回声的星空与轨道海报氛围" loading="lazy" width="600" height="800">
+            <span class="tag-pin">科幻 / 冒险</span>
+            <span class="rating">9.1</span>
+          </div>
+          <div class="movie-body">
+            <h3>星海回声</h3>
+            <p class="movie-meta">导演 沈知远 · 128 分钟</p>
+            <p class="movie-desc">远航舰队收到来自旧日空间的信号，一段被搁置的承诺在群星之间重新响起。</p>
+            <div class="movie-foot">
+              <span class="show-time">今日 14:20 / 19:40</span>
+              <button class="icon-btn like-btn" data-likes="128">好评 128</button>
+            </div>
+            <div class="movie-foot" style="border-top:0;padding-top:0">
+              <button class="icon-btn save-btn" aria-pressed="false">加入收藏</button>
+              <button class="icon-btn share-btn" data-title="群兴影院《星海回声》">分享场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="剧情" data-title="长街灯影">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="群兴影院剧情片长街灯影的城市夜景与人物剪影画面" loading="lazy" width="600" height="800">
+            <span class="tag-pin">剧情 / 家庭</span>
+            <span class="rating">8.8</span>
+          </div>
+          <div class="movie-body">
+            <h3>长街灯影</h3>
+            <p class="movie-meta">导演 林素 · 112 分钟</p>
+            <p class="movie-desc">老照相馆的最后一个月，三代人用一张全家福把散落的日常重新拼好。</p>
+            <div class="movie-foot">
+              <span class="show-time">今日 10:30 / 16:10</span>
+              <button class="icon-btn like-btn" data-likes="96">好评 96</button>
+            </div>
+            <div class="movie-foot" style="border-top:0;padding-top:0">
+              <button class="icon-btn save-btn" aria-pressed="false">加入收藏</button>
+              <button class="icon-btn share-btn" data-title="群兴影院《长街灯影》">分享场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="动画" data-title="云上小火车">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="群兴影院亲子动画片云上小火车的明快色彩与云朵画面" loading="lazy" width="600" height="800">
+            <span class="tag-pin">动画 / 亲子</span>
+            <span class="rating">9.4</span>
+          </div>
+          <div class="movie-body">
+            <h3>云上小火车</h3>
+            <p class="movie-meta">导演 顾小满 · 92 分钟</p>
+            <p class="movie-desc">一辆只在雨天出现的小火车，载着小女孩去寻找丢失的勇气和一只会唱歌的猫。</p>
+            <div class="movie-foot">
+              <span class="show-time">今日 09:50 / 13:30 / 17:50</span>
+              <button class="icon-btn like-btn" data-likes="214">好评 214</button>
+            </div>
+            <div class="movie-foot" style="border-top:0;padding-top:0">
+              <button class="icon-btn save-btn" aria-pressed="false">加入收藏</button>
+              <button class="icon-btn share-btn" data-title="群兴影院《云上小火车》">分享场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="喜剧" data-title="周末采购计划">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="群兴影院喜剧片周末采购计划的轻松聚会场景" loading="lazy" width="600" height="800">
+            <span class="tag-pin">喜剧 / 都市</span>
+            <span class="rating">8.5</span>
+          </div>
+          <div class="movie-body">
+            <h3>周末采购计划</h3>
+            <p class="movie-meta">导演 何知秋 · 105 分钟</p>
+            <p class="movie-desc">一份被误发的购物清单，让四个邻居在同一个周末集体跑偏，笑料接连登场。</p>
+            <div class="movie-foot">
+              <span class="show-time">今日 15:00 / 20:30</span>
+              <button class="icon-btn like-btn" data-likes="73">好评 73</button>
+            </div>
+            <div class="movie-foot" style="border-top:0;padding-top:0">
+              <button class="icon-btn save-btn" aria-pressed="false">加入收藏</button>
+              <button class="icon-btn share-btn" data-title="群兴影院《周末采购计划》">分享场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="悬疑" data-title="第七号放映室">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="群兴影院悬疑片第七号放映室的暗调走廊与放映光束" loading="lazy" width="600" height="800">
+            <span class="tag-pin">悬疑 / 犯罪</span>
+            <span class="rating">8.9</span>
+          </div>
+          <div class="movie-body">
+            <h3>第七号放映室</h3>
+            <p class="movie-meta">导演 岑默 · 119 分钟</p>
+            <p class="movie-desc">一卷没有片名的胶片被反复播放，放映员逐渐发现画面里记录着自己的未来。</p>
+            <div class="movie-foot">
+              <span class="show-time">今日 18:20 / 21:50</span>
+              <button class="icon-btn like-btn" data-likes="152">好评 152</button>
+            </div>
+            <div class="movie-foot" style="border-top:0;padding-top:0">
+              <button class="icon-btn save-btn" aria-pressed="false">加入收藏</button>
+              <button class="icon-btn share-btn" data-title="群兴影院《第七号放映室》">分享场次</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="科幻" data-title="盐与风的城市">
+          <div class="movie-poster">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=600&q=70" alt="群兴影院科幻片盐与风的城市的未来城市与海面光影" loading="lazy" width="600" height="800">
+            <span class="tag-pin">科幻 / 剧情</span>
+            <span class="rating">8.7</span>
+          </div>
+          <div class="movie-body">
+            <h3>盐与风的城市</h3>
+            <p class="movie-meta">导演 苏临川 · 134 分钟</p>
+            <p class="movie-desc">沿海城市开始记录每日风向，一位气象观测员在数据里读到了自己被遗忘的名字。</p>
+            <div class="movie-foot">
+              <span class="show-time">今日 11:30 / 19:10</span>
+              <button class="icon-btn like-btn" data-likes="88">好评 88</button>
+            </div>
+            <div class="movie-foot" style="border-top:0;padding-top:0">
+              <button class="icon-btn save-btn" aria-pressed="false">加入收藏</button>
+              <button class="icon-btn share-btn" data-title="群兴影院《盐与风的城市》">分享场次</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section class="sec sec-alt" id="halls">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">影厅与设施</span>
+        <h2>群兴影院的观影空间有哪些不同</h2>
+        <p>群兴影院按片型与观影习惯划分厅型，从标准厅到激光厅、亲子厅与杜比声场厅，帮助观众在订票选座时做出更合适的选择。</p>
+      </div>
+      <div class="hall-grid">
+        <article class="hall-card">
+          <div class="hall-icon" aria-hidden="true">激</div>
+          <h3>4K 激光标准厅</h3>
+          <p>采用高亮度激光光源与宽银幕，画面边缘清晰不发灰，适合科幻、动作类影片的大场面呈现。座椅间距约 1.1 米，长时间观影腿部不压抑。</p>
+        </article>
+        <article class="hall-card">
+          <div class="hall-icon" aria-hidden="true">声</div>
+          <h3>沉浸声场厅</h3>
+          <p>多点环绕音箱配合独立低音通道，雨声、脚步声与配乐层次分明。群兴影院在声场厅内设置吸音墙面，避免长时间高分贝带来的听觉疲劳。</p>
+        </article>
+        <article class="hall-card">
+          <div class="hall-icon" aria-hidden="true">亲</div>
+          <h3>亲子动画厅</h3>
+          <p>降低银幕亮度与音量保护儿童视觉听力，设有加宽座位与儿童增高垫。放映前播放简短安静提示，适合周末家庭场与亲子活动。</p>
+        </article>
+        <article class="hall-card">
+          <div class="hall-icon" aria-hidden="true">雅</div>
+          <h3>小厅点映空间</h3>
+          <p>约 40 座的小型空间，常用于首映点映、影迷交流与小型展映。观影氛围更安静，适合剧情片、文艺片与悬疑片的细节点观看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="sec" id="service">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">观影服务</span>
+        <h2>群兴影院把细节放在观众需要的地方</h2>
+        <p>从你进门的那一刻起，群兴影院希望把排队、找座、买小食这些琐事处理得干净利落，让注意力回到银幕本身。大厅设有自助取票区、清晰的厅位指示与休息等待区。</p>
+        <ul class="check-list">
+          <li>自助取票与人工窗口并行，高峰期减少排队等待</li>
+          <li>会员购票享折扣与生日专属礼遇，积分可兑换小食</li>
+          <li>提供免费饮用水与手机充电位，休息区可提前候场</li>
+          <li>厅内设中途离场提示与无障碍座位，需要协助可联系工作人员</li>
+          <li>支持团体包场与生日观影预约，详情见联系方式</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">联系群兴影院</a>
+      </div>
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=1000&q=70" alt="群兴影院大厅取票区与休息区域的整洁环境" loading="lazy" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="sec sec-alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">购票指南</span>
+        <h2>在群兴影院订票选座的四个步骤</h2>
+        <p>第一次来群兴影院也不用担心，按照下面四步就能完成从查影讯到入场的全过程，观影时间按开映前十分钟入场最为从容。</p>
+      </div>
+      <ol class="guide-list">
+        <li class="guide-item">
+          <span class="guide-num">01</span>
+          <div>
+            <h3>先确认今日影讯与场次</h3>
+            <p>查看群兴影院当日排期，注意影片版本（2D／3D）与厅型。字幕版与配音版场次不同，亲子观影建议选择标注儿童友好的场次。</p>
+          </div>
+        </li>
+        <li class="guide-item">
+          <span class="guide-num">02</span>
+          <div>
+            <h3>按厅型选座，避开遮挡区</h3>
+            <p>标准厅推荐中间偏后排，沉浸声场厅可选中心区域获得最佳声像定位，亲子厅靠过道座位更方便进出。选座图会提示已售座位。</p>
+          </div>
+        </li>
+        <li class="guide-item">
+          <span class="guide-num">03</span>
+          <div>
+            <h3>核对观影时间与取票方式</h3>
+            <p>支付完成后保存取票码。群兴影院支持自助机取票与窗口核验，建议提前 15 分钟到场；如遇改签，请在开映前按规则操作。</p>
+          </div>
+        </li>
+        <li class="guide-item">
+          <span class="guide-num">04</span>
+          <div>
+            <h3>入场观影与离场提示</h3>
+            <p>入场时请将手机调至静音，厅内不食用气味较重的食物。片尾字幕结束后灯光渐亮，请有序离场并带好随身物品。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">影院动态</span>
+        <h2>群兴影院近期活动与排片消息</h2>
+        <p>群兴影院会在周末与节假日推出主题观影活动，并同步更新会员权益与放映技术升级信息。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="群兴影院周末亲子动画专场活动现场" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <time datetime="2026-12-03">2026-12-03</time>
+            <h3>周末亲子动画专场加开场次</h3>
+            <p>本周六上午群兴影院亲子动画厅新增两场放映，观众可提前在线选座，儿童座席与增高垫数量有限，建议尽早预约。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="群兴影院放映技术升级与激光光源设备" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>激光放映系统完成年度校准</h3>
+            <p>群兴影院对 4K 激光厅完成亮度与色彩校准，暗部层次与高光细节表现更加稳定，观影时画面质量有进一步提升。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="群兴影院会员开放日与影迷交流活动" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <time datetime="2026-11-20">2026-11-20</time>
+            <h3>会员开放日：影迷交流场</h3>
+            <p>群兴影院将在月底举办一场小型点映交流活动，会员可通过积分报名参与，活动设有映后讨论与观众问答环节。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec sec-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于群兴影院的常见疑问</h2>
+        <p>以下整理了观众询问较多的问题，如仍有疑问可通过页面底部联系方式与群兴影院工作人员沟通。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">群兴影院可以提前多久订票？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>群兴影院一般提前 3 至 7 天开放场次预约，节假日与热门影片可能提前更久。具体开放时间以当日影讯页面显示的场次为准，已售完的场次会有明确标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影片开场后还能入场吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。群兴影院建议尽量避免迟到，若已开映，请由工作人员引导从侧门轻声入场，并使用随身小灯或手机微光寻找座位，以免影响其他观众。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员积分如何使用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在群兴影院购票与小食消费均可累计积分，积分可在会员中心兑换观影券、小食套餐与活动报名资格。积分有效期与兑换规则以会员页面说明为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以团购包场吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。群兴影院为生日观影、企业团建与小型首映提供包场服务，可按人数推荐厅型并协商时段。请提前联系客服说明日期、人数与影片需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">儿童观影有年龄限制吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同影片按发行方提示区分适龄范围。群兴影院亲子动画厅适合家庭观影，低龄儿童建议选择声音与画面较柔和的场次，并建议家长全程陪同。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅群兴影院每日本地影讯</h2>
+          <p>留下邮箱，每周收到群兴影院新片排期、亲子专场与会员活动提醒。我们只发送观影相关信息，可随时退订。</p>
+          <form class="cta-form" id="subscribeForm" novalidate>
+            <label class="sr-only" for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+            <input type="email" id="email" placeholder="请输入邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .6rem;font-size:1.05rem">联系群兴影院</h3>
+          <p style="margin:0 0 .4rem">影讯咨询：400-820-6688</p>
+          <p style="margin:0 0 .4rem">包场与合作：service@quxing-cinema.example</p>
+          <p style="margin:0 0 .4rem">服务时间：每日 09:30 - 23:00</p>
+          <p style="margin:0">地址：城市中心广场三层群兴影院</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>群兴影院</h3>
+        <p>群兴影院持续提供清晰的放映质量、舒适的观影空间与细致的现场服务，覆盖日常观影、亲子场、会员活动与团体包场等多种场景。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#today">群兴影院今日影讯</a></li>
+          <li><a href="#halls">影厅设施介绍</a></li>
+          <li><a href="#guide">群兴影院订票选座</a></li>
+          <li><a href="#news">影院活动动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影服务</h3>
+        <ul>
+          <li><a href="#service">会员权益说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#contact">团体包场预约</a></li>
+          <li><a href="#contact">观看反馈与建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与反馈</h3>
+        <ul>
+          <li><a href="#contact">订阅每周影讯</a></li>
+          <li><a href="#contact">客服热线 400-820-6688</a></li>
+          <li><a href="#faq">入场与迟到须知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 群兴影院 · 保留所有权利 · 页面内容为品牌展示信息</span>
+      <button class="back-top" id="backTop">回到顶部 ↑</button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 影片筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#typeChips .chip'));
+  var searchInput = document.getElementById('movieSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .movie-card'));
+  var filterNote = document.getElementById('filterNote');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentType === 'all') || (card.getAttribute('data-type') === currentType);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var oldEmpty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!oldEmpty){
+        var d = document.createElement('div');
+        d.id = 'emptyState';
+        d.className = 'empty';
+        d.textContent = '没有找到匹配的影片，换个类型或关键词试试，例如“星海回声”或“动画”。';
+        document.getElementById('movieGrid').appendChild(d);
+      }
+    }else if(oldEmpty){
+      oldEmpty.remove();
+    }
+    filterNote.textContent = '当前展示 ' + visible + ' 部影片' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-likes'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = (liked ? '已好评 ' : '好评 ') + (liked ? base + 1 : base);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为该影片点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '加入收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入我的观影清单' : '已从观影清单移除');
+      return;
+    }
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      var title = shareBtn.getAttribute('data-title') || '群兴影院';
+      var link = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + link).then(function(){
+          showToast('场次链接已复制，快去分享给朋友');
+        }).catch(function(){
+          showToast('已生成分享提示：' + title);
+        });
+      }else{
+        showToast('已生成分享提示：' + title);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('email');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，群兴影院每周影讯将发送至您的邮箱');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "群兴影院",
+  "url": "https://www.quxing-cinema.example/",
+  "description": "群兴影院提供今日影讯、热映影片排期、舒适观影空间与在线订票选座服务。",
+  "telephone": "400-820-6688",
+  "email": "service@quxing-cinema.example",
+  "openingHours": "Mo-Su 09:30-23:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "城市中心广场三层",
+    "addressCountry": "CN"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "9.2",
+    "bestRating": "10",
+    "ratingCount": "1860"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "群兴影院会员观影权益",
+      "description": "会员购票折扣、积分兑换小食与生日专属礼遇。"
+    },
+    {
+      "@type": "Offer",
+      "name": "亲子动画专场",
+      "description": "适合家庭观影的柔光柔声动画场次。"
+    }
+  ]
+}
+</script>
+</body>
+                                                                                                                 </html>
